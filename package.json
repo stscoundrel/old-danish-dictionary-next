@@ -25,16 +25,16 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@serwist/next": "^9.5.13",
+    "@serwist/next": "^9.6.0",
     "abbreviatrix": "^1.0.8",
     "markari": "^1.0.7",
-    "next": "16.4.0",
+    "next": "16.4.6",
     "old-danish-dictionary": "^0.2.3",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "reset-css": "^5.0.2",
     "riimut": "^0.9.1",
-    "sass": "^1.105.1",
+    "sass": "^1.108.2",
     "scandinavian-dictionary-crosslinker": "^0.7.0",
     "serwist": "^9.5.13",
     "sitemap": "9.0.1",
@@ -52,7 +52,7 @@
     "jest-environment-jsdom": "^30.5.2",
     "next-router-mock": "^0.9.13",
     "node-mocks-http": "^1.17.2",
-    "prettier": "^3.9.6",
+    "prettier": "^3.10.1",
     "react-test-renderer": "19.3.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
